@@ -4,7 +4,7 @@
 [![Latest release](https://img.shields.io/github/v/release/thebigcrafter/KygekWhitelistKick)](https://github.com/thebigcrafter/KygekWhitelistKick/releases)
 [![Downloads](https://img.shields.io/github/downloads/thebigcrafter/KygekWhitelistKick/total)](https://github.com/thebigcrafter/KygekWhitelistKick/releases)
 [![License](https://img.shields.io/github/license/thebigcrafter/KygekWhitelistKick)](LICENSE)
-[![Discord](https://img.shields.io/discord/1087729577004122112.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/PykBfE2TZ9)
+[![Discord](https://img.shields.io/discord/1087729577004122112?label=Discord&color=5865F2&logo=discord)](https://discord.gg/PykBfE2TZ9)
 
 > [!IMPORTANT]
 > Since version `2.2.1`, thebigcrafter's KygekWhitelistKick plugin is tailored mainly to work with the [Axolotl-PM](https://github.com/axolotl-pm/PocketMine-MP) server software. Plugin support on other post-PMMP forks are not guaranteed nor endorsed by thebigcrafter; if you would like to expand support into other post-PMMP forks, consider forking the [*`PM5-PMMP`*](https://github.com/thebigcrafter/KygekWhitelistKick/tree/pm5-pmmp) branch (which will bring you back to the original PMMP 5 version) into a new repository.
