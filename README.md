@@ -1,7 +1,13 @@
-# KygekWhitelistKick
+<h1 align="center">KygekWhitelistKick</h1>
 
-<a href="https://poggit.pmmp.io/p/KygekWhitelistKick"><img src="https://poggit.pmmp.io/shield.dl.total/KygekWhitelistKick"></a>
-[![Discord](https://img.shields.io/discord/735439472992321587.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/CXtqUZv)
+<p align="center">
+<a href="https://github.com/thebigcrafter/KygekWhitelistKick/releases/tag/v1.4.0"><img src="https://img.shields.io/badge/GitHub%20release-v1.4.0-blue?style=for-the-badge" alt="GitHub release v1.4.0" /></a>
+<a href="https://github.com/thebigcrafter/KygekWhitelistKick/blob/main/LICENSE"><img src="https://img.shields.io/github/license/thebigcrafter/KygekWhitelistKick?style=for-the-badge" alt="license" /></a>
+<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&amp;label=discord&amp;logo=discord&amp;style=for-the-badge" alt="discord" /></a>
+</p>
+
+> [!IMPORTANT]
+> The `pm3` branch is no longer maintained. Its final release is [v1.4.0](https://github.com/thebigcrafter/KygekWhitelistKick/releases/tag/v1.4.0) for PocketMine-MP API 3. Use [pm4](https://github.com/thebigcrafter/KygekWhitelistKick/tree/pm4) for API 4, or [pm5-pmmp](https://github.com/thebigcrafter/KygekWhitelistKick/tree/pm5-pmmp) for the original API 5 line.
 
 This plugin will kick players that are not OP or whitelisted in white-list.txt when server whitelist turned on (/whitelist on). This plugin will be useful if you often need to whitelist your server and you want all not whitelisted players to be kicked automatically. You can change the kick reason and to enable/disable kick via command or config.
 
@@ -18,7 +24,7 @@ This plugin will kick players that are not OP or whitelisted in white-list.txt w
 
 # How to Install
 
-1. Download the latest version (It is recommended to always download the latest version for the best experience, except you're having compatibility issues).
+1. Download the `KygekWhitelistKick.phar` asset from the [v1.4.0 release](https://github.com/thebigcrafter/KygekWhitelistKick/releases/tag/v1.4.0).
 2. Place the `KygekWhitelistKick.phar` file into the `plugins` folder.
 3. Restart the server.
 4. Done!
