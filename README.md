@@ -1,10 +1,13 @@
 <h1 align="center">KygekWhitelistKick</h1>
 
 <p align="center">
-<a href="https://poggit.pmmp.io/p/KygekWhitelistKick"><img src="https://poggit.pmmp.io/shield.dl.total/KygekWhitelistKick?style=for-the-badge" alt="poggit" /></a>
+<a href="https://github.com/thebigcrafter/KygekWhitelistKick/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/GitHub%20release-v2.1.0-blue?style=for-the-badge" alt="GitHub release v2.1.0" /></a>
 <a href="https://github.com/thebigcrafter/KygekWhitelistKick/blob/main/LICENSE"><img src="https://img.shields.io/github/license/thebigcrafter/KygekWhitelistKick?style=for-the-badge" alt="license" /></a>
-<a href="https://discord.gg/cEXW8uK6QA"><img src="https://img.shields.io/discord/970294579372912700?color=7289DA&label=discord&logo=discord&style=for-the-badge" alt="discord" /></a>
+<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&amp;label=discord&amp;logo=discord&amp;style=for-the-badge" alt="discord" /></a>
 </p>
+
+> [!IMPORTANT]
+> The `pm4` branch is no longer maintained. Its final release is [v2.1.0](https://github.com/thebigcrafter/KygekWhitelistKick/releases/tag/v2.1.0) for PocketMine-MP API 4. Use [pm5-pmmp](https://github.com/thebigcrafter/KygekWhitelistKick/tree/pm5-pmmp) for the original API 5 line, or [main](https://github.com/thebigcrafter/KygekWhitelistKick/tree/main) for Axolotl-PM.
 
 # 📖 About
 
@@ -23,7 +26,7 @@ This plugin will kick players that are not OP or whitelisted in white-list.txt w
 
 # ⬇️ Installation
 
-1. Download the latest version (It is recommended to always download the latest version for the best experience, except you're having compatibility issues).
+1. Download the `KygekWhitelistKick.phar` asset from the [v2.1.0 release](https://github.com/thebigcrafter/KygekWhitelistKick/releases/tag/v2.1.0).
 2. Place the `KygekWhitelistKick.phar` file into the `plugins` folder.
 3. Restart the server.
 4. Done!
