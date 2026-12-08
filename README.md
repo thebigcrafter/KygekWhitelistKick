@@ -1,10 +1,10 @@
-<h1 align="center">KygekWhitelistKick</h1>
+# KygekWhitelistKick
 
-<p align="center">
-<a href="https://github.com/thebigcrafter/KygekWhitelistKick/releases"><img src="https://img.shields.io/github/downloads/thebigcrafter/KygekWhitelistKick/total?style=for-the-badge" alt="GitHub downloads" /></a>
-<a href="https://github.com/thebigcrafter/KygekWhitelistKick#GPL-3.0-1"><img src="https://img.shields.io/github/license/thebigcrafter/KygekWhitelistKick?style=for-the-badge" alt="license" /></a>
-<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&label=discord&logo=discord&style=for-the-badge" alt="discord" /></a>
-</p>
+[![Build](https://github.com/thebigcrafter/KygekWhitelistKick/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/thebigcrafter/KygekWhitelistKick/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/thebigcrafter/KygekWhitelistKick)](https://github.com/thebigcrafter/KygekWhitelistKick/releases)
+[![Downloads](https://img.shields.io/github/downloads/thebigcrafter/KygekWhitelistKick/total)](https://github.com/thebigcrafter/KygekWhitelistKick/releases)
+[![License](https://img.shields.io/github/license/thebigcrafter/KygekWhitelistKick)](LICENSE)
+[![Discord](https://img.shields.io/discord/1087729577004122112.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/PykBfE2TZ9)
 
 > [!IMPORTANT]
 > Since version `2.2.1`, thebigcrafter's KygekWhitelistKick plugin is tailored mainly to work with the [Axolotl-PM](https://github.com/axolotl-pm/PocketMine-MP) server software. Plugin support on other post-PMMP forks are not guaranteed nor endorsed by thebigcrafter; if you would like to expand support into other post-PMMP forks, consider forking the [*`PM5-PMMP`*](https://github.com/thebigcrafter/KygekWhitelistKick/tree/pm5-pmmp) branch (which will bring you back to the original PMMP 5 version) into a new repository.
@@ -12,6 +12,11 @@
 # 📖 About
 
 This plugin will kick players that are not OP or whitelisted in white-list.txt when server whitelist turned on (/whitelist on). This plugin will be useful if you often need to whitelist your server and you want all not whitelisted players to be kicked automatically. You can change the kick reason and to enable/disable kick via command or config.
+
+# 📋 Requirements
+
+- PHP 8.4
+- Axolotl-PM API 5.0.0 through release 5.52.0
 
 # 🧩 Features
 
